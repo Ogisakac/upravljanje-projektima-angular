@@ -1,0 +1,125 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin",
+      "roles": [
+        "admin"
+      ]
+    },
+    {
+      "id": 2,
+      "username": "korisnik",
+      "password": "korisnik",
+      "roles": [
+        "user"
+      ]
+    }
+  ],
+  "projekti": [
+    {
+      "id": 1,
+      "naziv": "Angular aplikacija",
+      "opis": "Aplikacija za upravljanje projektima i zadacima",
+      "rokRealizacije": "2026-06-30"
+    },
+    {
+      "naziv": "Web prodavnica",
+      "opis": "Razvoj aplikacije za online prodaju proizvoda",
+      "rokRealizacije": "2027-10-30",
+      "id": 2
+    },
+    {
+      "naziv": "Studentski portal",
+      "opis": "Sistem za pregled predmeta, ispita i studentskih obaveza",
+      "rokRealizacije": "2026-08-01",
+      "id": 3
+    },
+    {
+      "naziv": "Java spring aplikacija",
+      "opis": "Aplikacija za upravljanje sistemom auto salona",
+      "rokRealizacije": "2026-10-30",
+      "id": 4
+    }
+  ],
+  "zadaci": [
+    {
+      "id": 5,
+      "projekatId": 5,
+      "opis": "Dodati korpu za kupovinu",
+      "status": 2,
+      "prioritet": 3
+    },
+    {
+      "id": 8,
+      "projekatId": 2,
+      "opis": "zadatak2",
+      "status": 2,
+      "prioritet": 2
+    },
+    {
+      "id": 9,
+      "projekatId": 1,
+      "opis": "Napravite rutiranje",
+      "status": 1,
+      "prioritet": 2
+    },
+    {
+      "id": 10,
+      "projekatId": 3,
+      "opis": "Pregledaj predmet",
+      "status": 1,
+      "prioritet": 1
+    },
+    {
+      "id": 11,
+      "projekatId": 3,
+      "opis": "Prijavi ispit",
+      "status": 2,
+      "prioritet": 3
+    },
+    {
+      "id": 12,
+      "projekatId": 3,
+      "opis": "Funkcionalnost uplati skolarinu",
+      "status": 1,
+      "prioritet": 3
+    },
+    {
+      "id": 13,
+      "projekatId": 1,
+      "opis": "Napravite formu za dodavanje zadataka",
+      "status": 2,
+      "prioritet": 2
+    },
+    {
+      "id": 14,
+      "projekatId": 2,
+      "opis": "Napraviti filter polja",
+      "status": 2,
+      "prioritet": 3
+    },
+    {
+      "id": 15,
+      "projekatId": 3,
+      "opis": "Funkcionalnost: anketa",
+      "status": 1,
+      "prioritet": 1
+    },
+    {
+      "id": 16,
+      "projekatId": 1,
+      "opis": "ss",
+      "status": 1,
+      "prioritet": 1
+    },
+    {
+      "id": 17,
+      "projekatId": 1,
+      "opis": "adsadsa",
+      "status": 2,
+      "prioritet": 3
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<div class="detalji-kontejner">
+  @if (projekat()) {
+    <div class="projekat-kartica">
+      <h2>{{ projekat()?.naziv }}</h2>
+      <p>{{ projekat()?.opis }}</p>
+      <p>
+        <strong>Rok realizacije:</strong>
+        {{ projekat()?.rokRealizacije }}
+      </p>
+    </div>
+
+    <div class="zadaci-header">
+      <h3>Zadaci projekta</h3>
+      <a [routerLink]="['/projekti', projekat()?.id, 'novi-zadatak']">
+        Dodaj zadatak
+      </a>
+    </div>
+
+    <app-zadaci
+      [zadaci]="zadaci()"
+      (obrisi)="obrisiZadatak($event)">
+    </app-zadaci>
+  }
+  <br>
+  <a routerLink="/projekti">Nazad na projekte</a>
+</div>

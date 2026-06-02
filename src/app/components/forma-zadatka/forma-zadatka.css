@@ -1,0 +1,73 @@
+.forma-kontejner {
+  max-width: 520px;
+  margin: 60px auto;
+  padding: 32px;
+  background: #111827;
+  color: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(54, 2, 82, 0.342);
+  
+}
+
+.forma-kontejner h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.form-grupa {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+
+.form-grupa label {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.form-grupa input,
+.form-grupa select {
+  padding: 12px;
+  background: #0b1020;
+  color: white;
+  border: 1px solid #2d3748;
+  border-radius: 8px;
+}
+
+.form-grupa input:focus,
+.form-grupa select:focus {
+  outline: none;
+  border-color: #8b5cf6;
+}
+
+.dodaj-izmeni {
+  width: 100%;
+  padding: 12px;
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.dodaj-izmeni:hover {
+  background: #7c3aed;
+}
+
+.greska{
+  margin-top: 6px;
+  color: #ef4444;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+input.ng-invalid.ng-touched, select.ng-invalid.ng-touched {
+  border-color: #ef4444;
+}
+
+.dodaj-izmeni:disabled{
+  opacity: 0.5;
+  cursor: not-allowed;
+}

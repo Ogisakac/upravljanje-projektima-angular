@@ -1,0 +1,35 @@
+<div class="login-kontejner">
+  <mat-card class="login-kartica">
+    <h2>Prijava korisnika</h2>
+    <form
+      [formGroup]="forma" (ngSubmit)="onSubmit()">
+      <div class="form-grupa">
+        <label>Korisničko ime</label>
+        <input type="text" formControlName="username">
+        @if (forma.controls.username.touched && forma.controls.username.invalid) {
+          <p class="greska">Korisnicko ime je obavezno!</p>
+        }
+      </div>
+
+      <div class="form-grupa">
+        <label>Lozinka</label>
+        <input type="password" formControlName="password">
+        @if (forma.controls.password.touched && forma.controls.password.invalid) {
+          <p class="greska">Lozinka je obavezna!</p>
+        }
+      </div>
+
+      <button mat-raised-button type="submit" class="login-dugme" [disabled]="forma.invalid">
+        Prijavi se
+      </button>
+    </form>
+
+    @if (erorPoruka()) {
+      <p class="greska">
+        {{ erorPoruka() }}
+      </p>
+    }
+
+  </mat-card>
+
+</div>

@@ -1,0 +1,55 @@
+<div class="filteri">
+  <select [(ngModel)]="izabraniStatus">
+    <option value="">Filtriraj po statusu</option>
+    <option value="1">Novo</option>
+    <option value="2">U toku</option>
+    <option value="3">Završeno</option>
+  </select>
+
+  <select [(ngModel)]="izabraniPrioritet">
+    <option value="">Svi prioriteti</option>
+    <option value="1">Nizak</option>
+    <option value="2">Srednji</option>
+    <option value="3">Visok</option>
+  </select>
+
+  <!-- <select [(ngModel)]="sortiranje">
+  <option value="">Bez sortiranja</option>
+  <option value="prioritet-rastuce">Prioritet rastuće</option>
+  <option value="prioritet-opadajuce">Prioritet opadajuće</option>
+</select> -->
+  <button class="reset-dugme" type="button"(click)="izabraniStatus=''; izabraniPrioritet=''">
+    Resetuj filtere
+</button>
+</div>
+
+
+
+<div class="zadaci-lista">
+  @for (zadatak of filtriraniZadaci; track zadatak.id) {
+    <div class="zadatak-kartica">
+      <p>
+        <strong>Opis:</strong>
+        {{ zadatak.opis }}
+      </p>
+
+      <p>
+        <strong>Status:</strong>
+        {{ dobaviNazivStatusa(zadatak.status) }}
+      </p>
+
+      <p>
+        <strong>Prioritet:</strong>
+        {{ dobaviNazivPrioriteta(zadatak.prioritet) }}
+      </p>
+
+      <a [routerLink]="['/izmena-zadatka', zadatak.id]">
+        Izmeni
+      </a>
+
+      <button type="button" (click)="obrisiZadatak(zadatak.id)">
+        Obriši
+      </button>
+    </div>
+  }
+</div>

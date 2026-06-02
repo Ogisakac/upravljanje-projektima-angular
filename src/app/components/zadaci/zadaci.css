@@ -1,0 +1,77 @@
+.filteri {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.reset-dugme{
+  padding: 10px 16px;
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.reset-dugme:hover {
+  background: #7c3aed;
+}
+
+.filteri select {
+  padding: 10px;
+  background: #111827;
+  color: white;
+  border: 1px solid #2d3748;
+  border-radius: 8px;
+}
+
+.zadaci-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.zadatak-kartica {
+  background: #111827;
+  color: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(54, 2, 82, 0.342);
+  
+}
+
+.zadatak-kartica p {
+  margin-bottom: 10px;
+}
+
+.zadatak-kartica a {
+  text-decoration: none;
+  padding: 8px 14px; 
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-right: 16px;
+  cursor: pointer;
+}
+
+.zadatak-kartica a:hover {
+  color: #a78bfa;
+}
+
+.zadatak-kartica button {
+  padding: 8px 14px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.zadatak-kartica button:hover {
+  background: #dc2626;
+}
+

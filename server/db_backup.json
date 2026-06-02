@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin",
+      "roles": ["admin"]
+    },
+    {
+      "id": 2,
+      "username": "korisnik",
+      "password": "korisnik",
+      "roles": ["user"]
+    }
+  ],
+  "projekti": [
+    {
+      "id": 1,
+      "naziv": "Angular aplikacija",
+      "opis": "Aplikacija za upravljanje projektima i zadacima",
+      "rokRealizacije": "2026-06-30"
+    },
+    {
+      "id": 2,
+      "naziv": "Web prodavnica",
+      "opis": "Razvoj aplikacije za online prodaju proizvoda",
+      "rokRealizacije": "2026-07-15"
+    },
+    {
+      "id": 3,
+      "naziv": "Studentski portal",
+      "opis": "Sistem za pregled predmeta, ispita i studentskih obaveza",
+      "rokRealizacije": "2026-08-01"
+    }
+  ],
+  "zadaci": [
+    {
+      "id": 1,
+      "projekatId": 1,
+      "opis": "Napraviti login formu",
+      "status": 1,
+      "prioritet": 3
+    },
+    {
+      "id": 2,
+      "projekatId": 1,
+      "opis": "Implementirati zastitu ruta pomocu guard-a",
+      "status": 2,
+      "prioritet": 3
+    },
+    {
+      "id": 3,
+      "projekatId": 1,
+      "opis": "Dodati prikaz liste projekata",
+      "status": 3,
+      "prioritet": 2
+    },
+    {
+      "id": 4,
+      "projekatId": 2,
+      "opis": "Napraviti prikaz proizvoda",
+      "status": 1,
+      "prioritet": 2
+    },
+    {
+      "id": 5,
+      "projekatId": 2,
+      "opis": "Dodati korpu za kupovinu",
+      "status": 2,
+      "prioritet": 3
+    }
+    
+  ]
+}

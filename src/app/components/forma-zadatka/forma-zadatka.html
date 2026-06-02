@@ -1,0 +1,41 @@
+<div class="forma-kontejner">
+  <h2>
+    {{ idZaIzmenu ? 'Izmena zadatka' : 'Dodavanje zadatka' }}
+  </h2>
+
+  <form [formGroup]="forma" (ngSubmit)="sacuvaj()">
+
+    <div class="form-grupa">
+      <label>Opis zadatka</label>
+      <input type="text" formControlName="opis">
+      @if (forma.controls.opis.touched && forma.controls.opis.invalid) {
+      <p class="greska">Opis je obavezan.</p>
+    }
+    </div>
+
+    <div class="form-grupa">
+      <label>Status</label>
+      
+      <select formControlName="status">
+        <option [value]="1">Novo</option>
+        <option [value]="2">U toku</option>
+        <option [value]="3">Završeno</option>
+      </select>
+    </div>
+
+    <div class="form-grupa">
+      <label>Prioritet</label>
+
+      <select formControlName="prioritet">
+        <option [value]="1">Nizak</option>
+        <option [value]="2">Srednji</option>
+        <option [value]="3">Visok</option>
+      </select>
+    </div>
+
+    <button class="dodaj-izmeni" type="submit" [disabled]="forma.invalid">
+      {{ idZaIzmenu ? 'Izmeni zadatak' : 'Dodaj zadatak' }}
+    </button>
+
+  </form>
+</div>

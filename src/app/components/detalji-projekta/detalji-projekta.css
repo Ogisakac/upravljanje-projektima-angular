@@ -1,0 +1,45 @@
+.detalji-kontejner {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.projekat-kartica {
+  background: #111827;
+  color: white;
+  padding: 26px;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(54, 2, 82, 0.342);
+  margin-bottom: 25px;
+}
+
+.zadaci-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.zadaci-header a {
+  background: #8b5cf6;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.zadaci-header a:hover {
+  background: #7c3aed;
+}
+
+.detalji-kontejner > a {
+  color: #8b5cf6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.detalji-kontejner > a:hover {
+  color: #a78bfa;
+}
+

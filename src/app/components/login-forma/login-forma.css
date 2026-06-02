@@ -1,0 +1,74 @@
+.login-kontejner {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-kartica {
+  width: 450px;
+  padding: 30px;
+  background: #111827;
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(54, 2, 82, 0.342);
+  
+}
+
+.login-kartica h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-grupa {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-grupa label {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.form-grupa input {
+  padding: 12px;
+  background: #0b1020;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+.form-grupa input:focus {
+  outline: none;
+  border-color: #8b5cf6;
+}
+
+.login-dugme {
+  height: 46px !important;
+  background: #8b5cf6 !important;
+  color: white !important;
+  font-weight: bold !important;
+  border-radius: 8px !important;
+}
+
+.login-dugme:hover {
+  background: #7c3aed !important;
+}
+
+.login-dugme.mat-mdc-button-disabled {
+  opacity: 0.6 !important;
+}
+
+.greska {
+  margin-top: 15px;
+  text-align: center;
+  color: #ef4444;
+  font-weight: bold;
+}
+

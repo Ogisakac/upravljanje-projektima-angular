@@ -1,0 +1,42 @@
+:host{
+  display: block;
+  padding: 24px;
+  background: #111827;
+  color: white;
+}
+
+h2{
+  color: white;
+  font-size: 24px;
+}
+
+p{
+  color: #cbd5e1;
+  font-size: 16px;
+}
+
+.dugmad{
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.potvrdi {
+  background: red !important;
+  color: white !important;
+  border-radius: 8px !important;
+}
+
+.potvrdi:hover {
+  background: darkred !important;
+}
+
+.otkazi {
+  background: #374151 !important;
+  color: white !important;
+  border-radius: 8px !important;
+}
+
+.otkazi:hover {
+  background: #4b5563 !important;
+}

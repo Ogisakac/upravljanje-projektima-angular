@@ -1,0 +1,24 @@
+<div class="header">
+  <h2>Lista projekata</h2>
+  <button type="button" (click)="logout()">
+    Odjavi se
+  </button>
+</div>
+
+
+<div class="projekti-kontejner">
+  @for(projekat of projekti(); track projekat.id){
+
+    <div class="projekat-kartica">
+      <h3>{{ projekat.naziv }}</h3>
+      <p>{{ projekat.opis }}</p>
+      <p>
+        <strong>Rok realizacije:</strong>
+        {{ projekat.rokRealizacije }}
+      </p>
+      <a [routerLink]="['/projekti', projekat.id]">
+        Detalji projekta
+      </a>
+    </div>
+  }
+</div>
