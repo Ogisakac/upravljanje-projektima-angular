@@ -1,7 +1,6 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, type OnInit } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
-
 import type { Zadatak } from '../../models/zadatak';
 import { ZadatakServices } from '../../services/zadatak-services';
 import { MatSnackBar, MatSnackBarModule } from '@angular/material/snack-bar';
@@ -12,7 +11,7 @@ import { MatSnackBar, MatSnackBarModule } from '@angular/material/snack-bar';
   templateUrl: './forma-zadatka.html',
   styleUrl: './forma-zadatka.css',
 })
-export class FormaZadatka {
+export class FormaZadatka implements OnInit{
   fb = inject(FormBuilder);
   router = inject(Router);
   activatedRoute = inject(ActivatedRoute);
@@ -33,7 +32,6 @@ export class FormaZadatka {
       if (p['projekatId']) {
         this.projekatId = Number(p['projekatId']);
       }
-
       if (p['id']) {
         this.idZaIzmenu = Number(p['id']);
 

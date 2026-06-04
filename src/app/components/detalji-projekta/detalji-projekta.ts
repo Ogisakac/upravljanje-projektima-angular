@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject, signal, type OnInit } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { MatDialog, MatDialogModule } from '@angular/material/dialog';
 import type { Projekat } from '../../models/projekat';
@@ -15,7 +15,7 @@ import { MatSnackBar, MatSnackBarModule } from '@angular/material/snack-bar';
   templateUrl: './detalji-projekta.html',
   styleUrl: './detalji-projekta.css',
 })
-export class DetaljiProjekta {
+export class DetaljiProjekta implements OnInit {
   activatedRoute = inject(ActivatedRoute);
   projekatService = inject(ProjekatServices);
   zadatakService = inject(ZadatakServices);

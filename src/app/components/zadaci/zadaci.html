@@ -12,18 +12,11 @@
     <option value="2">Srednji</option>
     <option value="3">Visok</option>
   </select>
-
-  <!-- <select [(ngModel)]="sortiranje">
-  <option value="">Bez sortiranja</option>
-  <option value="prioritet-rastuce">Prioritet rastuće</option>
-  <option value="prioritet-opadajuce">Prioritet opadajuće</option>
-</select> -->
+  
   <button class="reset-dugme" type="button"(click)="izabraniStatus=''; izabraniPrioritet=''">
     Resetuj filtere
 </button>
 </div>
-
-
 
 <div class="zadaci-lista">
   @for (zadatak of filtriraniZadaci; track zadatak.id) {
@@ -48,7 +41,7 @@
       </a>
 
       <button type="button" (click)="obrisiZadatak(zadatak.id)">
-        Obriši
+        Obrisi
       </button>
     </div>
   }

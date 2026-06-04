@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject, signal, type OnInit } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 
 import { Projekat } from '../../models/projekat';
@@ -11,7 +11,7 @@ import { LoginServices } from '../../services/login-services';
   templateUrl: './projekti.html',
   styleUrl: './projekti.css'
 })
-export class Projekti {
+export class Projekti implements OnInit {
   projekatService = inject(ProjekatServices);
   loginService = inject(LoginServices);
   router = inject(Router)

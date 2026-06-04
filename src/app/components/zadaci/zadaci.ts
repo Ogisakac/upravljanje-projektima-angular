@@ -17,15 +17,10 @@ export class Zadaci {
   @Output() obrisi = new EventEmitter<number>();
   
   izabraniStatus = '';
-  izabraniPrioritet = '';
-  // sortiranje = '';
-
- 
-
+  izabraniPrioritet = ''; 
 
   get filtriraniZadaci() {
     let filtrirani = this.zadaci;
-
     if (this.izabraniStatus !== '') {
       filtrirani = filtrirani.filter(
         z => z.status === Number(this.izabraniStatus)
@@ -36,23 +31,8 @@ export class Zadaci {
       filtrirani = filtrirani.filter(
         z => z.prioritet === Number(this.izabraniPrioritet)
       );
-    }
-
-    // if(this.sortiranje === "prioritet-rastuce"){
-    //   filtrirani.sort((a, b) => a.prioritet - b.prioritet)
-    // }
-
-    // if(this.sortiranje === "prioritet-opadajuce"){
-    //   filtrirani.sort((a, b) => b.prioritet - a.prioritet)
-    // }
-
-  
-    
-   
-
+    }   
     return filtrirani;
-
-    
   }
 
   dobaviNazivStatusa(status: number): string {

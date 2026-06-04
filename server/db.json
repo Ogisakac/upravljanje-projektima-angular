@@ -110,15 +110,22 @@
     {
       "id": 16,
       "projekatId": 1,
-      "opis": "ss",
+      "opis": "Napravite gardove i zastitite pojedine rute",
       "status": 1,
       "prioritet": 1
     },
     {
       "id": 17,
-      "projekatId": 1,
-      "opis": "adsadsa",
+      "projekatId": 2,
+      "opis": "zadatak3",
       "status": 2,
+      "prioritet": 3
+    },
+    {
+      "id": 18,
+      "projekatId": 4,
+      "opis": "Funkcionalnost: ne dozvoli da se jedan auto proda vise puta",
+      "status": 1,
       "prioritet": 3
     }
   ]

@@ -9,7 +9,7 @@ export const authGuard: CanActivateFn = () => {
   if (token) {
     return true;
   }
-
+  
   router.navigate(['/login']);
 
   return false;

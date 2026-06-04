@@ -5,8 +5,7 @@
   background: #111827;
   color: white;
   border-radius: 14px;
-  box-shadow: 0 8px 30px rgba(54, 2, 82, 0.342);
-  
+  box-shadow: 0 8px 30px rgba(54, 2, 82, 0.342); 
 }
 
 .forma-kontejner h2 {
@@ -19,7 +18,6 @@
   flex-direction: column;
   margin-bottom: 18px;
 }
-
 
 .form-grupa label {
   margin-bottom: 8px;

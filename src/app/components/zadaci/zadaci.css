@@ -36,11 +36,14 @@
 
 .zadatak-kartica {
   background: #111827;
-  color: white;
+  transition: 0.2s;
   padding: 22px;
   border-radius: 14px;
   box-shadow: 0 8px 30px rgba(54, 2, 82, 0.342);
-  
+}
+
+.zadatak-kartica:hover {
+  transform: translateY(-3px)
 }
 
 .zadatak-kartica p {
