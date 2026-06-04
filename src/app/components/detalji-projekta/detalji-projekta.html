@@ -1,3 +1,4 @@
+
 <div class="detalji-kontejner">
   @if (projekat()) {
     <div class="projekat-kartica">
@@ -9,8 +10,16 @@
       </p>
     </div>
 
+    <h3 class="statistika-h3">Prikaz statistike:</h3>
+    <div class="statistika">
+      <p>Ukupno zadataka: {{ zadaci().length }}</p>
+      <p>Novo: {{ getBrojNovih() }}</p>
+      <p>U toku: {{ getBrojUToku() }}</p>
+      <p>Zavrseno: {{ getBrojZavrsenih() }}</p>
+    </div>
+
     <div class="zadaci-header">
-      <h3>Zadaci projekta</h3>
+      <h3>Zadaci projekta:</h3>
       <a [routerLink]="['/projekti', projekat()?.id, 'novi-zadatak']">
         Dodaj zadatak
       </a>

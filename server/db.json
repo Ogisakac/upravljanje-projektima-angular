@@ -62,7 +62,7 @@
       "id": 9,
       "projekatId": 1,
       "opis": "Napravite rutiranje",
-      "status": 1,
+      "status": 3,
       "prioritet": 2
     },
     {
@@ -125,6 +125,13 @@
       "id": 18,
       "projekatId": 4,
       "opis": "Funkcionalnost: ne dozvoli da se jedan auto proda vise puta",
+      "status": 1,
+      "prioritet": 3
+    },
+    {
+      "id": 19,
+      "projekatId": 1,
+      "opis": "Napravite localStorage",
       "status": 1,
       "prioritet": 3
     }

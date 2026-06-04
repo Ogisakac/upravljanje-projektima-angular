@@ -12,6 +12,22 @@
   margin-bottom: 25px;
 }
 
+.statistika {
+  margin: 24px 0;
+  padding: 20px;
+  border-radius: 16px;
+  background: #111827;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 8px 30px rgba(54, 2, 82, 0.342);
+
+}
+
+.statistika p {
+  margin: 12px 0;
+  font-size: 16px;
+  font-weight: 550;
+}
+
 .zadaci-header {
   display: flex;
   justify-content: space-between;

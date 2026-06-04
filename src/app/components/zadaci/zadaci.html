@@ -12,6 +12,12 @@
     <option value="2">Srednji</option>
     <option value="3">Visok</option>
   </select>
+
+  <select [(ngModel)]="izabranoSortiranje">
+    <option value="">Bez sortiranja</option>
+    <option value="prioritet-rastuce">Prioritet rastuce</option>
+    <option value="prioritet-opadajuce">Prioritet opadajuce</option>
+  </select>
   
   <button class="reset-dugme" type="button"(click)="izabraniStatus=''; izabraniPrioritet=''">
     Resetuj filtere

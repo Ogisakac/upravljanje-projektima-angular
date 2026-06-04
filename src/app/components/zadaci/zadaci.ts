@@ -18,6 +18,7 @@ export class Zadaci {
   
   izabraniStatus = '';
   izabraniPrioritet = ''; 
+  izabranoSortiranje = '';
 
   get filtriraniZadaci() {
     let filtrirani = this.zadaci;
@@ -31,7 +32,15 @@ export class Zadaci {
       filtrirani = filtrirani.filter(
         z => z.prioritet === Number(this.izabraniPrioritet)
       );
-    }   
+    }
+    
+    if(this.izabranoSortiranje === 'prioritet-rastuce'){
+      filtrirani = [...filtrirani].sort((a,b) => a.prioritet - b.prioritet);
+    }
+    if(this.izabranoSortiranje === 'prioritet-opadajuce'){
+      filtrirani = [...filtrirani].sort((a,b) => b.prioritet - a.prioritet);
+    }
+    
     return filtrirani;
   }
 

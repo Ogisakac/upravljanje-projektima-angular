@@ -7,7 +7,6 @@ import { tap } from 'rxjs';
 })
 export class LoginServices {
   http = inject(HttpClient);
-
   token = "";
   payload: any = {};
 

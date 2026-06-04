@@ -8,6 +8,7 @@ import { ZadatakServices } from '../../services/zadatak-services';
 import { Zadaci } from '../zadaci/zadaci';
 import { PotvrdaBrisanja } from '../potvrda-brisanja/potvrda-brisanja';
 import { MatSnackBar, MatSnackBarModule } from '@angular/material/snack-bar';
+import { StatusZadatka } from '../../enums/status-zadatka';
 
 @Component({
   selector: 'app-detalji-projekta',
@@ -36,6 +37,18 @@ export class DetaljiProjekta implements OnInit {
         this.zadaci.set(d);
       });
     });
+  }
+
+  getBrojNovih(){
+    return this.zadaci().filter(z => z.status === StatusZadatka.Novo).length;
+  }
+
+  getBrojUToku(){
+    return this.zadaci().filter(z => z.status === StatusZadatka.UToku).length;
+  }
+
+  getBrojZavrsenih(){
+    return this.zadaci().filter(z => z.status === StatusZadatka.Zavrseno).length;
   }
 
   obrisiZadatak(id: number) {
